@@ -1,0 +1,16 @@
+id: t1105-ingress-tool-transfer
+name: T1105 Ingress Tool Transfer Setup
+description: Creates staging server with downloadable tool for T1105 exercise
+tactic: command-and-control
+technique_id: T1105
+technique_name: Ingress Tool Transfer
+sub_technique: ""
+tag: "mitre"
+executors:
+  - name: sh
+    platform: linux
+    command: |
+      git clone https://github.com/hacktifytechnologies/C2 /tmp/C2-challenges 2>/dev/null || git -C /tmp/C2-challenges pull --quiet
+      bash /tmp/C2-challenges/T1105-Ingress_Tool_Transfer/setup.sh
+    payloads: []
+    parsers: []
