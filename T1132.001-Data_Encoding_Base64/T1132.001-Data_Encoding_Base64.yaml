@@ -1,0 +1,16 @@
+id: t1132-001-data-encoding-base64
+name: T1132.001 Standard Encoding Setup
+description: Creates multi-layer encoded C2 commands for T1132.001 decoding exercise
+tactic: command-and-control
+technique_id: T1132
+technique_name: Data Encoding
+sub_technique: "Standard Encoding"
+tag: "mitre"
+executors:
+  - name: sh
+    platform: linux
+    command: |
+      git clone https://github.com/hacktifytechnologies/C2 /tmp/C2-challenges 2>/dev/null || git -C /tmp/C2-challenges pull --quiet
+      bash /tmp/C2-challenges/T1132.001-Data_Encoding_Base64/setup.sh
+    payloads: []
+    parsers: []
