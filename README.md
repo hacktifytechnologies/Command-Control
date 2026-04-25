@@ -14,4 +14,4 @@
 | 10 | T1568.002-Domain_Generation_Algorithm | T1568.002 DGA | Windows | Expert |
 
 ## Credentials: Linux `player/Player@123` | Windows `player/Player@123!`
-## Flag: `HACKTIFY{TECHNIQUE_DESCRIPTION_<hash/hostname>}`
+
