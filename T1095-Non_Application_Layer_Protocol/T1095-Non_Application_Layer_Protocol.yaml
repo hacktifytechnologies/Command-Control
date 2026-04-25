@@ -1,0 +1,16 @@
+id: t1095-non-application-layer-protocol
+name: T1095 Non-Application Layer Protocol Setup
+description: Deploys custom XOR-obfuscated raw TCP C2 for T1095 exercise
+tactic: command-and-control
+technique_id: T1095
+technique_name: Non-Application Layer Protocol
+sub_technique: ""
+tag: "mitre"
+executors:
+  - name: sh
+    platform: linux
+    command: |
+      git clone https://github.com/hacktifytechnologies/C2 /tmp/C2-challenges 2>/dev/null || git -C /tmp/C2-challenges pull --quiet
+      bash /tmp/C2-challenges/T1095-Non_Application_Layer_Protocol/setup.sh
+    payloads: []
+    parsers: []
