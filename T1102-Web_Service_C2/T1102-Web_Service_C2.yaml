@@ -1,0 +1,16 @@
+id: t1102-web-service-c2
+name: T1102 Web Service C2 Setup
+description: Creates GitHub/Discord-style web service C2 agent demo for T1102
+tactic: command-and-control
+technique_id: T1102
+technique_name: Web Service
+sub_technique: ""
+tag: "mitre"
+executors:
+  - name: psh
+    platform: windows
+    command: |
+      if (-not (Test-Path "C:\Temp\C2-challenges")) { git clone https://github.com/hacktifytechnologies/C2 "C:\Temp\C2-challenges" } else { git -C "C:\Temp\C2-challenges" pull --quiet }
+      powershell -ExecutionPolicy Bypass -File "C:\Temp\C2-challenges\T1102-Web_Service_C2\setup.ps1"
+    payloads: []
+    parsers: []
