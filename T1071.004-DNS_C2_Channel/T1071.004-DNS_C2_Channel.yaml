@@ -1,0 +1,16 @@
+id: t1071-004-dns-c2-channel
+name: T1071.004 DNS C2 Channel Setup
+description: Deploys DNS TXT-based C2 server and agent for T1071.004 exercise
+tactic: command-and-control
+technique_id: T1071
+technique_name: Application Layer Protocol
+sub_technique: "DNS"
+tag: "mitre"
+executors:
+  - name: sh
+    platform: linux
+    command: |
+      git clone https://github.com/hacktifytechnologies/C2 /tmp/C2-challenges 2>/dev/null || git -C /tmp/C2-challenges pull --quiet
+      bash /tmp/C2-challenges/T1071.004-DNS_C2_Channel/setup.sh
+    payloads: []
+    parsers: []
